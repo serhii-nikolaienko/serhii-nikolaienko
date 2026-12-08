@@ -20,6 +20,6 @@ I have been a developer since 2012 and I run [Seganiko](https://seganiko.com/en/
 
 - [Recovering lost WooCommerce payments: payment links, QR codes and no duplicate orders](https://dev.to/serhii_nikolaienko/recovering-lost-woocommerce-payments-payment-links-qr-codes-and-no-duplicate-orders-18l6)
 
-Off screen: mountains, nature and stars. I speak French, English, Ukrainian and Russian.
+Off screen: mountains, nature and stars. I speak English, Ukrainian and Russian, and I am learning French.
 
 [About me](https://seganiko.com/en/author/serhii-nikolaienko/) · [Projects](https://seganiko.com/en/portfolio/) · [LinkedIn](https://www.linkedin.com/in/seganiko/)
